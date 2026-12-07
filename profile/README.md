@@ -13,6 +13,10 @@
   <a href="https://wago.sh/discord">discord</a>
 </p>
 
-Hi there! We build [Wago](https://github.com/wago-org/wago), a wonderfully quick, compact, and extensible WebAssembly runtime for Go. It compiles Wasm straight to native machine code, in pure Go, no CGO.
+<p align="center">
+  Hi there! We build <a href="https://github.com/wago-org/wago">Wago</a>, a wonderfully quick, compact, and extensible WebAssembly runtime for Go. It compiles Wasm straight to native machine code, in pure Go, no CGO.
+</p>
 
-Wago is still in beta. If you'd like a hand in where it goes next, come say hi on [Discord](https://wago.sh/discord).
+<p align="center">
+  Wago is still in beta. If you'd like a hand in where it goes next, come say hi on <a href="https://wago.sh/discord">Discord</a>.
+</p>
