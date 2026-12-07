@@ -7,12 +7,10 @@
 </h1>
 
 <p align="center">
-  <a href="https://wago.sh">website</a> ·
-  <a href="https://docs.wago.sh">docs</a> ·
+  <a href="https://wago.sh">wago</a> ·
   <a href="https://plugins.wago.sh">plugins</a> ·
-  <a href="https://wago.sh/#performance">benchmarks</a> ·
-  <a href="https://wago.sh/discord">discord</a> ·
-  <a href="https://github.com/sponsors/JairusSW">sponsor</a>
+  <a href="https://docs.wago.sh">docs</a> ·
+  <a href="https://wago.sh/discord">discord</a>
 </p>
 
 Hi there! We build [Wago](https://github.com/wago-org/wago), a wonderfully quick, compact, and extensible WebAssembly runtime for Go. It compiles Wasm straight to native machine code, in pure Go, no CGO.
